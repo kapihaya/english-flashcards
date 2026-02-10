@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英単語フラッシュカード</title>
+  <link rel="stylesheet" href="flashcard.css">
+</head>
+<body>
+
+<audio id="flip-sound" src="flip.mp3"></audio>
+<audio id="click-sound" src="click.mp3"></audio> 
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Noto+Sans+JP:wght@500&display=swap" rel="stylesheet">
+
+  <div class="container">
+    <h1>英単語フラッシュカード</h1>
+
+    <h2 id="progress">1 / 4</h2>
+    <div class="card-area">
+      <div class="card" id="card" onclick="flipCard()">
+        <div class="card-flont">
+          <p>apple</p>
+        </div>
+            <div class="card-back">
+          <p>りんご</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="botton-area">
+      <button onclick="nextWord()">次の単語</button>
+    </div>
+
+  </div>
+  <script src="flashcard.js"></script>
+</body>
+</html>
